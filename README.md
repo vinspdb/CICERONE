@@ -14,7 +14,7 @@
 *Vincenzo Pasquadibisceglie, Annalisa Appice, Donato Malerba*
 
 
-[*CICERONE: A Natural Language-based Global Approach for Object-Centric Predictive Process Monitoring*]
+[*CICERONE: A Natural Language-based Global Approach for Object-Centric Predictive Process Monitoring*](https://doi.org/10.1016/j.is.2026.102788)
 
 # How to Use
 
